@@ -492,9 +492,25 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3613727380736137761, guid: 2f8d00bf5057f624e949aef802595da9, type: 3}
+      propertyPath: m_Size.y
+      value: 3.0105808
+      objectReference: {fileID: 0}
+    - target: {fileID: 3613727380736137761, guid: 2f8d00bf5057f624e949aef802595da9, type: 3}
+      propertyPath: m_Size.z
+      value: 0.9267906
+      objectReference: {fileID: 0}
+    - target: {fileID: 3613727380736137761, guid: 2f8d00bf5057f624e949aef802595da9, type: 3}
+      propertyPath: m_Center.y
+      value: 1.5350219
+      objectReference: {fileID: 0}
+    - target: {fileID: 3613727380736137761, guid: 2f8d00bf5057f624e949aef802595da9, type: 3}
+      propertyPath: m_Center.z
+      value: -0.036604702
+      objectReference: {fileID: 0}
     - target: {fileID: 9173423748846241886, guid: 2f8d00bf5057f624e949aef802595da9, type: 3}
       propertyPath: m_Mass
-      value: 60
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9173423748846241886, guid: 2f8d00bf5057f624e949aef802595da9, type: 3}
       propertyPath: m_Constraints
@@ -666,6 +682,30 @@ PrefabInstance:
     - target: {fileID: 4137935515181272689, guid: 5906afba0bccc4cf199f7e2022428eec, type: 3}
       propertyPath: m_Name
       value: Crate_01
+      objectReference: {fileID: 0}
+    - target: {fileID: 6656970760467670718, guid: 5906afba0bccc4cf199f7e2022428eec, type: 3}
+      propertyPath: m_Size.x
+      value: 1.7247925
+      objectReference: {fileID: 0}
+    - target: {fileID: 6656970760467670718, guid: 5906afba0bccc4cf199f7e2022428eec, type: 3}
+      propertyPath: m_Size.y
+      value: 1.6667147
+      objectReference: {fileID: 0}
+    - target: {fileID: 6656970760467670718, guid: 5906afba0bccc4cf199f7e2022428eec, type: 3}
+      propertyPath: m_Size.z
+      value: 1.661149
+      objectReference: {fileID: 0}
+    - target: {fileID: 6656970760467670718, guid: 5906afba0bccc4cf199f7e2022428eec, type: 3}
+      propertyPath: m_Center.x
+      value: -0.005455017
+      objectReference: {fileID: 0}
+    - target: {fileID: 6656970760467670718, guid: 5906afba0bccc4cf199f7e2022428eec, type: 3}
+      propertyPath: m_Center.y
+      value: 0.83335733
+      objectReference: {fileID: 0}
+    - target: {fileID: 6656970760467670718, guid: 5906afba0bccc4cf199f7e2022428eec, type: 3}
+      propertyPath: m_Center.z
+      value: -0.053413033
       objectReference: {fileID: 0}
     - target: {fileID: 7613013787426364627, guid: 5906afba0bccc4cf199f7e2022428eec, type: 3}
       propertyPath: m_LocalPosition.x
